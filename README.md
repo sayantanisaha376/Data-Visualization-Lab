@@ -1,49 +1,61 @@
+
 # Data-Management-and-Visualization-Lab-Assignments
-##  Student Details
-- *Name:* Poulomi Das
-- *Course:* B.Tech CSE  (7B)
-- *Enrollment No.:* A91005222133
-- *Course:* Data Management and Visualization
-- *Course Code:* CSE446
-- *University:* Amity University Kolkata  
+
+## Student Information
+
+* **Name:** Sayantani Saha
+* **Program:** B.Tech CSE (7B)
+* **Enrollment Number:** A91005222061
+* **Subject:** Data Management and Visualization
+* **Course Code:** CSE446
+* **University:** Amity University Kolkata
 
 ---
 
-##  Repository Overview
-This repository contains all the lab assignments completed as part of the Data Mining & Visualization coursework. Each assignment demonstrates different concepts of data handling, visualization, and basic animation using Python.
+## About This Repository
 
-The tasks range from simple static plots to dynamic and animated visualizations, along with data preprocessing techniques like handling missing values and detecting outliers.
+This repository includes all the lab assignments completed for the **Data Management and Visualization** course. The experiments focus on understanding data analysis, visualization techniques, and basic animation using Python.
+
+The assignments cover a wide range of topics—from basic plotting techniques to advanced concepts like animated visualizations, data preprocessing, missing value handling, and outlier detection.
 
 ---
 
-##  List of Experiments
+## Experiments Included
 
-1. Draw a Line Chart  
-2. Draw a Histogram  
-3. Line Chart using User Input  
-4. Animated Moving Circle  
-5. Animated Line  
-6. Create a Complete Graph (User-defined vertices)
-7. A. Static Pie Chart  
-7. B. Dynamic Pie Chart  
-8. A. Static Bar Graph  
-8. B. Dynamic Bar Graph  
-9. A. Static Scatter Plot  
-9. B. Dynamic Scatter Plot  
-10. Subplot (Bar Graph + Scatter Plot)
-11. Handling Missing Values  
-12. A. Animated Circle using Keyboard Control  
-12. B. Animated Circle using User Input  
-13. Handling Missing Values, Detecting Outliers & Visualization using Pie Chart  
-14. A. Draw a Box Plot using a given dataset  
-14. B. Draw a Scatter Plot showing outliers, clusters, and correlation
+1. Line Chart Visualization
+2. Histogram Plot
+3. Line Chart with User Input
+4. Moving Circle Animation
+5. Animated Line Graph
+6. Creation of Complete Graph (User-defined vertices)
+7. * Static Pie Chart
+   * Dynamic Pie Chart
+8. * Static Bar Graph
+   * Dynamic Bar Graph
+9. * Static Scatter Plot
+   * Dynamic Scatter Plot
+10. Combined Subplots (Bar Graph + Scatter Plot)
+11. Missing Value Handling
+12.
+
+* Animated Circle using Keyboard Input
+* Animated Circle using User-defined Input
+
+13. Missing Value Handling, Outlier Detection & Pie Chart Visualization
+14.
+
+* Box Plot using Dataset
+* Scatter Plot for Outliers, Clusters, and Correlation Analysis
+
 ---
 
-##  Technologies Used
-- *Programming Language:* Python  
-- *Libraries:*
-  - matplotlib
-  - numpy
-  - pandas
-  - pygame (for animation)
+## Technologies and Tools
+
+* **Language:** Python
+* **Libraries Used:**
+
+  * `matplotlib` (for data visualization)
+  * `numpy` (for numerical computations)
+  * `pandas` (for data manipulation and preprocessing)
+  * `pygame` (for animations)
 
